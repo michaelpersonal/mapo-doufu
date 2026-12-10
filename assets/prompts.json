@@ -1,0 +1,242 @@
+{
+ "engine": "MiniMax-H3-Image (h3-image-render, local mlx-serve :11363, 2K)",
+ "style_line": "photorealistic food product photography, dark charcoal slate stone surface, warm directional side light from the upper left, deep soft shadows, single-light setup, 85mm lens, shallow depth of field, calm premium cookbook mood, muted palette of charcoal grey, warm brown, deep chili red, no text, no watermark, no people",
+ "cutout_style_line": "photorealistic studio product photograph, warm directional side light from the upper left, soft realistic shadows on the subject only, muted natural tones, no props, no plate, no board, no table, nothing beneath the subject",
+ "green_screen_line": "the subject alone and centered, flat solid chroma-green background (#00B140) filling the entire frame edge to edge, evenly lit with no gradient, no shadow cast on the background",
+ "keying": "studio green-screen keyer (~/studio/tools/key/green.py, dominance key + feather + despill + auto-trim, hard 60 / soft 20 / pad 12)",
+ "images": [
+  {
+   "file": "raw-bg-board.png",
+   "kind": "backdrop",
+   "seed": 4101,
+   "size": "2240x1280",
+   "seconds": 40.7,
+   "prompt": "<style_line>. Empty scene: a square dark walnut cutting board lying flat on the slate surface, centered in the lower half of the frame, generous empty slate space above it, wide composition, straight-on camera with a slight three-quarter elevation, nothing else in the scene"
+  },
+  {
+   "file": "raw-tofu-block.png",
+   "kind": "cutout",
+   "seed": 4112,
+   "size": "1536x1152",
+   "seconds": 48.6,
+   "superseded": "seed 4102 (39.7 s) rendered the block on a slate slab — style line fought the green screen; v2 dropped the surface",
+   "prompt": "<cutout_style_line>. One single 8 cm block of soft white silken tofu, smooth moist surface with a slight sheen, viewed at a slight three-quarter elevation. <green_screen_line>"
+  },
+  {
+   "file": "raw-cleaver.png",
+   "kind": "cutout",
+   "seed": 4113,
+   "size": "1536x1152",
+   "seconds": 41.5,
+   "superseded": "seed 4103 (45.0 s) — cleaver on a stone slab",
+   "prompt": "<cutout_style_line>. One Chinese cleaver, wide rectangular carbon-steel blade with a dark wooden handle, held at a slight diagonal as if suspended mid-air. <green_screen_line>"
+  },
+  {
+   "file": "raw-cubes.png",
+   "kind": "cutout",
+   "seed": 4114,
+   "size": "1536x1152",
+   "seconds": 39.9,
+   "superseded": "seed 4104 (42.7 s) — cubes on a slate slab",
+   "prompt": "<cutout_style_line>. About twenty even 2 cm cubes of white silken tofu gathered in one loose neat pile, slight three-quarter elevation. <green_screen_line>"
+  },
+  {
+   "file": "raw-cubes-scatter.png",
+   "kind": "cutout",
+   "seed": 4115,
+   "size": "1536x1152",
+   "seconds": 39.8,
+   "superseded": "seed 4105 (43.8 s) — scattered cubes on a slate slab",
+   "prompt": "<cutout_style_line>. About twenty 2 cm cubes of white silken tofu scattered loosely over a small area, a few cubes apart and slightly rotated, as if just tossed from above, slight three-quarter elevation. <green_screen_line>"
+  },
+  {
+   "file": "raw-bg-pot.png",
+   "kind": "backdrop",
+   "seed": 4121,
+   "size": "2048x1152",
+   "prompt": "photorealistic food product photography, dark charcoal slate stone surface, warm directional side light from the upper left, deep soft shadows, single-light setup, 85mm lens, shallow depth of field, calm premium cookbook mood, muted palette of charcoal grey, warm brown, deep chili red, no text, no watermark, no people. A large black cast-iron pot of simmering water on the slate surface, small gentle bubbles breaking the surface, a faint haze of steam above it, wide composition, centered in the lower half of the frame, generous empty slate space above, straight-on camera with a slight three-quarter elevation, nothing else in the scene"
+  },
+  {
+   "file": "raw-steam.png",
+   "kind": "cutout",
+   "seed": 4141,
+   "size": "1152x1536",
+   "prompt": "photorealistic studio product photograph, warm directional side light from the upper left, soft realistic shadows on the subject only, muted natural tones, no props, no plate, no board, no table, nothing beneath the subject. Only a single tall wisp of white vapour: one delicate semi-transparent plume of pure steam curling gently upward, fading to nothing at the top and bottom. The steam is the ONLY thing in the frame: no cup, no mug, no glass, no bowl, no container, no object of any kind, just the vapour itself. the subject alone and centered, flat solid chroma-green background (#00B140) filling the entire frame edge to edge, evenly lit with no gradient, no shadow cast on the background  [v1 seed 4131 grew a coffee mug; re-rendered]"
+  },
+  {
+   "file": "raw-bg-wok.png",
+   "kind": "backdrop",
+   "seed": 4122,
+   "size": "2048x1152",
+   "prompt": "photorealistic food product photography, dark charcoal slate stone surface, warm directional side light from the upper left, deep soft shadows, single-light setup, 85mm lens, shallow depth of field, calm premium cookbook mood, muted palette of charcoal grey, warm brown, deep chili red, no text, no watermark, no people. An empty black cast-iron wok on the slate surface over a low warm flame, a thin sheen of clear rippling oil inside, wide composition, centered in the lower half of the frame, generous empty slate space above, straight-on camera with a slight three-quarter elevation, nothing else in the scene"
+  },
+  {
+   "file": "mince-raw (placeholder-note)",
+   "kind": "note",
+   "seed": null,
+   "size": "2048x1152",
+   "prompt": "Qwen-Image-Turbo edit of raw-bg-wok.png: add one loose mound of raw pink ground pork mince, soft-clumped and pale, in the center of the wok. [H3 direct render seed 4123 rejected: wok position/angle did not match bg-wok]"
+  },
+  {
+   "file": "raw-doubanjiang.png",
+   "kind": "cutout",
+   "seed": 4132,
+   "size": "1536x1152",
+   "prompt": "photorealistic studio product photograph, warm directional side light from the upper left, soft realistic shadows on the subject only, muted natural tones, no props, no plate, no board, no table, nothing beneath the subject. A small white porcelain spoon holding coarse deep-red doubanjiang chili bean paste with visible chili flakes and a gloss of red oil, held level as if mid-pour. the subject alone and centered, flat solid chroma-green background (#00B140) filling the entire frame edge to edge, evenly lit with no gradient, no shadow cast on the background"
+  },
+  {
+   "file": "raw-aromatics.png",
+   "kind": "cutout",
+   "seed": 4133,
+   "size": "1536x1152",
+   "prompt": "photorealistic studio product photograph, warm directional side light from the upper left, soft realistic shadows on the subject only, muted natural tones, no props, no plate, no board, no table, nothing beneath the subject. A small loose scatter of minced garlic pieces, a few thin ginger slices and a handful of dark fermented black beans, grouped together as one falling handful. the subject alone and centered, flat solid chroma-green background (#00B140) filling the entire frame edge to edge, evenly lit with no gradient, no shadow cast on the background"
+  },
+  {
+   "file": "raw-slurry.png",
+   "kind": "cutout",
+   "seed": 4134,
+   "size": "1152x1536",
+   "prompt": "photorealistic studio product photograph, warm directional side light from the upper left, soft realistic shadows on the subject only, muted natural tones, no props, no plate, no board, no table, nothing beneath the subject. A thin steady stream of creamy white cornstarch slurry pouring down from the rim of a small white ceramic bowl held above, the stream vertical and smooth. the subject alone and centered, flat solid chroma-green background (#00B140) filling the entire frame edge to edge, evenly lit with no gradient, no shadow cast on the background"
+  },
+  {
+   "file": "raw-bg-bowl-empty.png",
+   "kind": "backdrop",
+   "seed": 4142,
+   "size": "2048x1152",
+   "prompt": "photorealistic food product photography, dark charcoal slate stone surface, warm directional side light from the upper left, deep soft shadows, single-light setup, 85mm lens, shallow depth of field, calm premium cookbook mood, muted palette of charcoal grey, warm brown, deep chili red, no text, no watermark, no people. An empty deep white porcelain bowl sitting on the slate surface, the bowl is completely empty: bare glossy white porcelain interior clearly visible inside, absolutely no food, no sauce, no ingredients inside the bowl, wide composition, centered in the lower half of the frame, generous empty slate space above, straight-on camera with a slight three-quarter elevation, nothing else in the scene  [v1 seed 4124 came out filled with mapo tofu; re-rendered]"
+  },
+  {
+   "file": "raw-bg-table.png",
+   "kind": "backdrop",
+   "seed": 4125,
+   "size": "2048x1152",
+   "prompt": "photorealistic food product photography, dark charcoal slate stone surface, warm directional side light from the upper left, deep soft shadows, single-light setup, 85mm lens, shallow depth of field, calm premium cookbook mood, muted palette of charcoal grey, warm brown, deep chili red, no text, no watermark, no people. The finished mapo tofu scene: a deep white porcelain bowl full of glossy red mapo tofu sprinkled with green onion, beside a small white bowl of steamed white rice, both on the slate surface, wide composition, centered in the lower half of the frame, generous empty slate space above, straight-on camera with a slight three-quarter elevation"
+  },
+  {
+   "file": "raw-hero-top.png",
+   "kind": "backdrop",
+   "seed": 4126,
+   "size": "2048x1152",
+   "prompt": "photorealistic food product photography, dark charcoal slate stone surface, warm directional side light from the upper left, deep soft shadows, single-light setup, 85mm lens, shallow depth of field, calm premium cookbook mood, muted palette of charcoal grey, warm brown, deep chili red, no text, no watermark, no people. Directly overhead top-down view of the finished mapo tofu: a deep white porcelain bowl full of glossy deep-red mapo tofu with minced beef and scattered green onion rings, centered, wide composition, centered in the lower half of the frame, generous empty slate space above, straight-on camera with a slight three-quarter elevation"
+  },
+  {
+   "file": "raw-pepper.png",
+   "kind": "cutout",
+   "seed": 4135,
+   "size": "1536x1152",
+   "prompt": "photorealistic studio product photograph, warm directional side light from the upper left, soft realistic shadows on the subject only, muted natural tones, no props, no plate, no board, no table, nothing beneath the subject. A small loose pile of roasted Sichuan peppercorns, dark reddish-brown split husks with a few black seeds, finely ground-coarse texture. the subject alone and centered, flat solid chroma-green background (#00B140) filling the entire frame edge to edge, evenly lit with no gradient, no shadow cast on the background"
+  },
+  {
+   "file": "raw-scallion.png",
+   "kind": "cutout",
+   "seed": 4136,
+   "size": "1536x1152",
+   "prompt": "photorealistic studio product photograph, warm directional side light from the upper left, soft realistic shadows on the subject only, muted natural tones, no props, no plate, no board, no table, nothing beneath the subject. A small loose pile of finely sliced fresh green scallion rings, bright green and crisp, scattered as a handful would fall. the subject alone and centered, flat solid chroma-green background (#00B140) filling the entire frame edge to edge, evenly lit with no gradient, no shadow cast on the background"
+  },
+  {
+   "file": "raw-chili-dried.png",
+   "kind": "cutout",
+   "seed": 4137,
+   "size": "1536x1152",
+   "prompt": "photorealistic studio product photograph, warm directional side light from the upper left, soft realistic shadows on the subject only, muted natural tones, no props, no plate, no board, no table, nothing beneath the subject. Two or three dried red chilies, wrinkled deep-red skins with stems, lying together as one small group. the subject alone and centered, flat solid chroma-green background (#00B140) filling the entire frame edge to edge, evenly lit with no gradient, no shadow cast on the background"
+  },
+  {
+   "file": "mince-raw (Qwen edit)",
+   "kind": "qwen-edit",
+   "engine": "Qwen-Image-Turbo edit (:11312, 2048x1152)",
+   "seed": 4201,
+   "seconds": 49.3,
+   "prompt": "Add to the wok one loose mound of raw pink ground pork mince, soft-clumped and pale pink, sitting in the center of the wok in the oil. Keep the camera, framing, lighting, the dark slate surface and the cookware exactly as they are in the input photo. Change only what is described. Photorealistic, same style as the input.",
+   "source": "raw-bg-wok.png"
+  },
+  {
+   "file": "browned-1",
+   "kind": "qwen-edit",
+   "engine": "Qwen-Image-Turbo edit (:11312, 2048x1152)",
+   "seed": 4202,
+   "seconds": 46.5,
+   "prompt": "The ground pork mince in the wok is now browned and broken into small crumbles, lightly seared golden-brown with a few darker edges, still a loose mound in the center of the wok. Keep the camera, framing, lighting, the dark slate surface and the cookware exactly as they are in the input photo. Change only what is described. Photorealistic, same style as the input.",
+   "source": "raw-mince-raw.png"
+  },
+  {
+   "file": "browned-2",
+   "kind": "qwen-edit",
+   "engine": "Qwen-Image-Turbo edit (:11312, 2048x1152)",
+   "seed": 4203,
+   "seconds": 46.8,
+   "prompt": "A spoonful of coarse deep-red doubanjiang chili bean paste has been mixed into the browned mince: the whole mound is now coated in bubbling deep red chili oil with visible chili flakes, rich and glossy. Keep the camera, framing, lighting, the dark slate surface and the cookware exactly as they are in the input photo. Change only what is described. Photorealistic, same style as the input.",
+   "source": "raw-browned-1.png"
+  },
+  {
+   "file": "sauce-thin",
+   "kind": "qwen-edit",
+   "engine": "Qwen-Image-Turbo edit (:11312, 2048x1152)",
+   "seed": 4204,
+   "seconds": 50.1,
+   "prompt": "Loose liquid has been added to the wok around the mince, forming a thin loose bubbling red sauce, and now a dozen pale white tofu cubes, each about 2 cm, rest partially submerged in the sauce in the center of the wok. Keep the camera, framing, lighting, the dark slate surface and the cookware exactly as they are in the input photo. Change only what is described. Photorealistic, same style as the input.",
+   "source": "raw-browned-2.png"
+  },
+  {
+   "file": "sauce-glossy",
+   "kind": "qwen-edit",
+   "engine": "Qwen-Image-Turbo edit (:11312, 2048x1152)",
+   "seed": 4205,
+   "seconds": 47.8,
+   "prompt": "The red sauce in the wok has reduced to a thick glossy lacquer clinging to the tofu cubes and mince, deep red, shiny, with small bubbles, appetizing. Keep the camera, framing, lighting, the dark slate surface and the cookware exactly as they are in the input photo. Change only what is described. Photorealistic, same style as the input.",
+   "source": "raw-sauce-thin.png"
+  },
+  {
+   "file": "bowl-full",
+   "kind": "qwen-edit",
+   "engine": "Qwen-Image-Turbo edit (:11312, 2048x1152)",
+   "seed": 4206,
+   "seconds": 48.0,
+   "prompt": "The white porcelain bowl is now filled with finished mapo tofu: glossy deep-red sauce with pale tofu cubes, minced meat and a sprinkle of green onion, mounded slightly above the rim. Keep the camera, framing, lighting, the dark slate surface and the cookware exactly as they are in the input photo. Change only what is described. Photorealistic, same style as the input.",
+   "source": "raw-bg-bowl-empty.png"
+  },
+  {
+   "file": "raw-steam-black.png",
+   "kind": "additive-layer",
+   "engine": "Qwen-Image-Turbo edit (:11312, 2048x1152)",
+   "seed": 4143,
+   "seconds": 40.3,
+   "prompt": "steam wisp on pure black background, used with CSS mix-blend-mode:screen (no keying) Keep the camera, framing, lighting, the dark slate surface and the cookware exactly as they are in the input photo. Change only what is described. Photorealistic, same style as the input."
+  },
+  {
+   "file": "raw-pot-tofu.png",
+   "kind": "landed-state edit",
+   "source": "raw-bg-pot.png",
+   "engine": "Qwen-Image-Turbo edit (:11312, 2048x1152)",
+   "seed": 4301,
+   "seconds": 37.3,
+   "prompt": "About fifteen small white tofu cubes, each about 2 cm, now float in the simmering water inside the pot, spread loosely across the middle of the water surface, partly submerged, with bubbles around them. All of them are inside the pot. Keep the camera, framing, lighting, the dark slate surface and the cookware exactly as they are in the input photo. Change only what is described. Photorealistic, same style as the input.",
+   "added": "2026-12-09 fix: pieces land inside the cookware"
+  },
+  {
+   "file": "raw-browned-3.png",
+   "kind": "landed-state edit",
+   "source": "raw-browned-2.png",
+   "engine": "Qwen-Image-Turbo edit (:11312, 2048x1152)",
+   "seed": 4302,
+   "seconds": 38.9,
+   "prompt": "Minced garlic, thin ginger slivers and a small handful of black fermented soybeans are scattered on top of the red mince mound in the wok, just landed, all inside the wok. Keep the camera, framing, lighting, the dark slate surface and the cookware exactly as they are in the input photo. Change only what is described. Photorealistic, same style as the input.",
+   "added": "2026-12-09 fix: pieces land inside the cookware"
+  },
+  {
+   "file": "raw-bowl-garnish.png",
+   "kind": "landed-state edit",
+   "source": "raw-bowl-full.png",
+   "engine": "Qwen-Image-Turbo edit (:11312, 2048x1152)",
+   "seed": 4303,
+   "seconds": 38.7,
+   "prompt": "A light scattering of whole reddish-brown Sichuan peppercorns and extra fresh bright-green sliced green onion rings sit on top of the mapo tofu in the middle of the bowl, all inside the bowl. Keep the camera, framing, lighting, the dark slate surface and the cookware exactly as they are in the input photo. Change only what is described. Photorealistic, same style as the input.",
+   "added": "2026-12-09 fix: pieces land inside the cookware"
+  }
+ ],
+ "totals": {
+  "renders_run": 9,
+  "render_seconds_total": 381.7,
+  "kept_images": 5,
+  "note": "v1 cut-outs (seeds 4102-4105, 171.2 s total) were discarded; see superseded fields"
+ }
+}
