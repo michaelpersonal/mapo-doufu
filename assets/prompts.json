@@ -197,7 +197,7 @@
   {
    "file": "raw-steam-black.png",
    "kind": "additive-layer",
-   "engine": "Qwen-Image-Turbo edit (:11312, 2048x1152)",
+   "engine": "MiniMax H3-Image (h3-image-render, seed 4143)",
    "seed": 4143,
    "seconds": 40.3,
    "prompt": "steam wisp on pure black background, used with CSS mix-blend-mode:screen (no keying) Keep the camera, framing, lighting, the dark slate surface and the cookware exactly as they are in the input photo. Change only what is described. Photorealistic, same style as the input."
